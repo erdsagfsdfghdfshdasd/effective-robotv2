@@ -1,0 +1,8 @@
+{
+  "key.category.vibehud.keys": "VibeHUD",
+  "key.vibehud.playpause": "Play / Pause",
+  "key.vibehud.next": "Next Track",
+  "key.vibehud.prev": "Previous Track",
+  "key.vibehud.toggle": "Toggle HUD",
+  "key.vibehud.edit": "Move HUD (layout editor)"
+}

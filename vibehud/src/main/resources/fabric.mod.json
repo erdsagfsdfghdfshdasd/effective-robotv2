@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vibehud",
+  "version": "${version}",
+  "name": "VibeHUD",
+  "description": "Spotify now-playing HUD with synced word-by-word lyrics.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.vibehud.VibeHudClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
