@@ -296,7 +296,7 @@ public class HudRenderer {
         double fx = -sy * cp, fy = -sp, fz = cy * cp;   // camera forward
         double rx = -cy, rz = -sy;                      // camera right
         double ux = -sy * sp, uy = cp, uz = cy * sp;    // camera up
-        Vec3d eye = mc.player.getLerpedEyePos(pt);
+        Vec3d eye = mc.player.getEyePos();
         Vec3d cam = third ? eye.subtract(fx * 4, fy * 4, fz * 4) : eye;
         Vec3d center = eye.add(0, -0.35, 0);
 
